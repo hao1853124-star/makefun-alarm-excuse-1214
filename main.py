@@ -49,6 +49,10 @@ def statement(line: str) -> list[str]:
             gaps.append(f"stock excuse banned: {cliche}")
     if not 14 <= len(line.split()) <= 26:
         gaps.append("short enough to say from inside a drawer")
+    if not line.endswith("."):
+        gaps.append("end with a full stop; snooze is over")
+    if "frankly I needed" not in line:
+        gaps.append("the clock's candour needs its 'frankly'")
     return gaps
 
 
